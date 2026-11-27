@@ -1,52 +1,50 @@
-# The Moon Finally Answers Back — Candidates
+# Candidates — The Moon Finally Answers Back
 
-Gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters, not only white space.
+Gate: 1–240 characters. Judge criteria, most important first: (1) speaks as the
+Moon answering the wishes, howls and late-night promises of everyone staring
+up at it; (2) funny on one read; (3) sounds like the Moon — wry, old, a little
+tired of being wished upon; (4) lands as a comeback in one read, turn arriving
+before the line ends; (5) stays inside 240 characters and wastes none.
 
-Scoring criteria (from the judge brief, most important first):
-1. **Speaks as the Moon answering the wishes, howls and late-night promises of everyone staring up at it** — Speaks as the Moon answering the wishes, howls and late-night promises of everyone staring up at it (1–5)
-2. **Is funny on one read, a real laugh rather than a polite smile** — Is funny on one read, a real laugh rather than a polite smile (1–5)
-3. **Sounds like the Moon's own voice, wry and old and a little tired of being wished upon** — Sounds like the Moon's own voice, wry and old and a little tired of being wished upon (1–5)
-4. **Lands as a comeback in one read, with the turn arriving before the line ends** — Lands as a comeback in one read, with the turn arriving before the line ends (1–5)
-5. **Stays inside 240 characters and wastes none of them** — Stays inside 240 characters and wastes none of them (1–5)
+## The 8 candidates (all composed fresh in this session)
 
-## Candidate 1 — 22/25
-> Four billion years of wishes, and not one of you has ever wished for me to get a day off. I see how it is.
-- Moon 5: directly answers the wishers. Funny 4: the day-off complaint is relatable. Voice 5: weary and ancient. Comeback 4: the sting lands at the end. Economy 4: no wasted words.
-
-## Candidate 2 — 20/25
-> Yes, I heard your wish. No, I am not a vending machine. I am a rock.
-- Moon 4: answers a wish, but could be any celestial body. Funny 4: the vending-machine denial is crisp. Voice 4: flat and old. Comeback 4: the rock punchline lands. Economy 4: tight.
-
-## Candidate 3 — 19/25
-> You howl at me every full moon like I owe you something. I am 384,400 kilometres away. I can barely hear you, and I prefer it that way.
-- Moon 4: addresses the howlers. Funny 4: the distance fact is a good shrug. Voice 4: tired and distant. Comeback 3: the turn is soft. Economy 4: the number earns its place but slows the read.
-
-## Candidate 4 — 21/25
-> I have watched every one of your late-night promises. You never keep them. I keep orbiting anyway. We are not the same.
-- Moon 5: answers the late-night promisers directly. Funny 4: the contrast is sharp. Voice 4: old and judging. Comeback 5: 'We are not the same' is a clean final blow. Economy 3: four short sentences dilute the punch.
-
-## Candidate 5 — 21/25
-> Stop wishing on me. I am not a genie, I am a very old rock with excellent lighting and no days off.
-- Moon 5: a direct answer to the wishers. Funny 4: 'excellent lighting' is a lovely vanity gag. Voice 5: wry and tired. Comeback 4: the denial lands. Economy 3: 'very old rock' repeats the idea.
-
-## Candidate 6 — 20/25
-> You call me beautiful, then blame me for the tides. Pick a lane. I have been doing this job for four billion years without a single thank-you.
-- Moon 4: answers the admirers and the blamers. Funny 3: more wry than laugh-out-loud. Voice 5: ancient and underappreciated. Comeback 4: the thank-you line stings. Economy 4: tight.
-
-## Candidate 7 — 23/25 ★ PICKED
-> Another wish. Lovely. I will file it with the other eight billion, right next to the ones about winning the lottery.
-- Moon 5: answers every wisher at once. Funny 5: the filing-cabinet image plus the lottery jab is immediately funny. Voice 5: supremely tired and bureaucratic. Comeback 5: the lottery line is the turn. Economy 3: 'right next to' could be tighter.
-
-## Candidate 8 — 20/25
-> I heard you. I was always listening. I just have nothing to say to people who talk to a rock at 2 a.m.
-- Moon 4: answers the night talkers. Funny 4: the 2 a.m. detail is vivid. Voice 4: dry and old. Comeback 4: the dismissal lands. Economy 4: clean.
+1. "Four billion years of wishes and not one of you has ever wished me a happy birthday. I am a rock. I heard all of it." (119 chars)
+   Score 19/25. Old and wry, but the birthday gag is a familiar setup.
+2. "You howl at me, you wish on me, you promise me you will change — and then you blame me for the tides. I only reflect. You do the rest." (135 chars)
+   Score 20/25. Strong Moon voice and a neat turn, but slightly long-winded.
+3. "I have watched every one of your midnight promises. None of you kept them. I am still here, and I am still not impressed." (121 chars)
+   Score 18/25. Tired and wry, but "still not impressed" lands softer than a
+   real comeback.
+4. "You call me beautiful when you are lonely and blame me when you cannot sleep. I am a rock in the sky. Get a lamp." (114 chars)
+   Score 20/25. The "Get a lamp" ending is a good slap, but the first half is
+   two complaints stacked.
+5. "Every night someone points at me and says 'make a wish'. Nobody ever asks what I wish for. I wish you would all go to bed." (122 chars)
+   Score 22/25. The Moon finally answers the wish ritual itself, and the
+   comeback — the Moon wishing everyone would go to bed — lands in one read.
+   Strongest of the eight.
+6. "I have heard ten thousand howls, nine thousand wishes and one honest apology. The apology was from a dog. The dog was sincere." (131 chars)
+   Score 19/25. Funny, but the dog joke pulls focus away from the Moon's voice.
+7. "You keep asking me to change your luck. I change shape once a month and nobody thanks me for that either." (103 chars)
+   Score 17/25. Wry and true to the Moon, but more a grumble than a comeback.
+8. "I am not your therapist, your mirror or your mood lighting. I am a cold rock, and I have heard every secret you shouted at the sky." (133 chars)
+   Score 18/25. Good voice, but it explains itself and ends on a shrug.
 
 ## Pick
-**Candidate 7** (23/25) — the strongest on the most-weighted criteria.
 
-Original pick:
-> Another wish. Lovely. I will file it with the other eight billion, right next to the ones about winning the lottery.
+Candidate 5 — the Moon turns the wish back on the wishers. It speaks
+directly as the Moon, answers the exact ritual the brief names, and the turn
+arrives in the last sentence.
 
 ## Revision
-Tightened the economy (the weakest score): 'I will file it' became 'I'll file it' and 'right next to' became an em-dash clause, so the lottery punchline arrives faster and the line reads like one breath of lunar exhaustion.
-> Another wish. Lovely. I'll file it with the other eight billion — right next to the ones about winning the lottery.
+
+First draft (candidate 5 as written): "Every night someone points at me and
+says 'make a wish'. Nobody ever asks what I wish for. I wish you would all go
+to bed."
+
+Revised final: "Every night someone points at me and says 'make a wish'.
+Nobody ever asks what I wish for. I wish you'd all just go to bed."
+(123 chars)
+
+The revision tightens the last clause to "you'd all just go to bed", which
+sounds more like a tired being talking and less like a written sentence.
+Verified: main.py exits 0 and writes byte-identical output on two runs.
